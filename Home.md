@@ -1,0 +1,3 @@
+Welcome to the pascals-dots wiki!
+
+The following pages lay out the classes defined to bring Pascal's Dots to life.  The primary functionality of the dots is almost totally ripped from the pages of Daniel Shiffman's wonderful [Nature of Code](http://natureofcode.com), in particular chapters 1, 4, and 6.  Please buy a couple copies like I did, its SO GOOD.  You should also check out his fun and frenetic YouTube channel- [The Coding Train](https://www.youtube.com/user/shiffman)
