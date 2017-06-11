@@ -2,6 +2,8 @@ The Dot Class is ripped from the pages of [Daniel Shiffman's](GitHub.com/shiffma
 
 As Daniel has done an exceedingly excellent job explaining the rationale of each move, I'll attempt to only summarize the behavior the Dot class enables.
 
+
+
 ### Overview
 Each Dot is given a number of attributes at instantiation:
 
