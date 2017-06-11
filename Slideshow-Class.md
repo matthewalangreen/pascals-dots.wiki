@@ -1,1 +1,1 @@
--- Slideshow Class --
+This is a simple wrapper for the Processing [save()](https://processing.org/reference/save_.html) method that names "screenshots" sequentially, saves them to disk and holds file name/location in an ArrayList of Strings.  This would enable recall of the screenshots within the same sketch.  I had originally intended to have a 'slideshow" mode that would start after a certain amount of inactivity.  I still may -- its not implemented yet.
