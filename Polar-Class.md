@@ -1,1 +1,5 @@
--- Polar Class --
+This class is used to plot various Polar curves on screen.  I experimented with curves in Desmos: https://www.desmos.com/calculator/mic1r81ces and found very satisfying curves as I changed the 'a' value slightly.
+
+In this current version each (x,y) pair is calculated and stored in an `ArrayList` of `PVector` locations which will be fed to the Dot's as targets to acquire.  Though, they could be just as easily used to draw the entire graph on screen at once by simply looping over each location in the ArrayList and drawing a `point()` or `ellipse()` at each location.
+
+In this current version the 'a' values are created and stored in a float[] array in the header of the sketch.  In future revisions I'd like to move these vaules into the class itself and also create functions to randomly pick new 'a' values to create greater variety.
