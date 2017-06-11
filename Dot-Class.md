@@ -6,15 +6,14 @@ As Daniel has done an exceedingly excellent job explaining the rationale of each
 ***
 
 ### Overview
-Each Dot is given a number of attributes at instantiation:
+Each Dot is given a number of attributes at instantiation. These are clearly named and control things like the Dot's initial location, current (and changing) location, its velocity, acceleration, radius and color (to name a few).  
 
-##### PVector data
-* location, velocity,acceleration,newLocation
+The primary methods are:
+* `pulse()`
+* `setNewLocation(float x, float y)`
+* `seek(PVector target)`
+* arrive(PVector target)`
+* display()`
+* `isDead()`
 
-##### Float data
-* firstX,firstY,radius, lifespan,maxForce,maxSpeed,radiusChange,deathRate
-
-##### Other data
-* boolean growing
-* int counter
-
+They behave as you'd expect.  What's exciting the amount of varying behaviors that a swarm of dots creates as other dots begin to "die."  When dot 1 dies, it passes its location on the polar curve (the target) to the next dot leaving its location to be acquired by dot 3.  This passing of locations intensifies as dots begin to die in larger groups creating a chaotic spasm behavior on the tail of the polar graph.  This chaos is intensified by rapidly switching the polar curve targets.
