@@ -12,8 +12,8 @@ The primary methods are:
 * `pulse()`
 * `setNewLocation(float x, float y)`
 * `seek(PVector target)`
-* arrive(PVector target)`
-* display()`
+* `arrive(PVector target)`
+* `display()`
 * `isDead()`
 
 They behave as you'd expect.  What's exciting the amount of varying behaviors that a swarm of dots creates as other dots begin to "die."  When dot 1 dies, it passes its location on the polar curve (the target) to the next dot leaving its location to be acquired by dot 3.  This passing of locations intensifies as dots begin to die in larger groups creating a chaotic spasm behavior on the tail of the polar graph.  This chaos is intensified by rapidly switching the polar curve targets.
